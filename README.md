@@ -1,19 +1,70 @@
-# R.E.P.O. 피규어
+# R.E.P.O. Figure
 
-Fusion 360으로 모델링하고, 3D 프린터로 출력해 도색한 피규어입니다.
+A hand-painted, 3D-printed figure of a character from the game R.E.P.O., made as a gift for my girlfriend.
+**Press it and its mouth opens.** It comes with a name stand, an engraved R.E.P.O. license and a display case.
 
-<img src="images/repo-mouth.gif" alt="누르면 입이 벌어지는 R.E.P.O. 피규어" width="600">
+<img src="images/repo-mouth.gif" alt="The R.E.P.O. figure opening its mouth when pressed" width="600">
 
-게임 R.E.P.O.의 캐릭터를 선물용으로 만든 피규어입니다. 모델링, 출력, 도색을 직접 했고, **누르면 입이 벌어집니다.** 전시용 케이스와 레이저로 각인한 아크릴 카드도 함께 만들었습니다.
+| Made in | June 2026 |
+|---|---|
+| **Modeled in** | Fusion 360 |
+| **Made with** | 3D printing, sanding, painting, engraving |
+| **The set** | Figure, name stand, R.E.P.O. license, display case |
 
-| 모델링 | 출력 | 입이 벌어지는 구조 |
-|---|---|---|
-| ![Fusion 360 모델링](images/repo-cad.jpg) | ![도색 전 출력물](images/repo-print.jpg) | ![기둥과 스프링으로 된 내부 구조](images/repo-mechanism.jpg) |
+## The finished set
 
-출력이 잘되지 않거나 크기가 맞지 않는 부품은 수정해서 다시 출력했습니다. 표면을 다듬은 뒤 도색했고, 안경은 철사로 만들었습니다.
+<img src="images/finished.jpg" alt="The figure in its display case with the license in front" width="480">
 
-[제작기 보기](https://blog.naver.com/dhelwllcd/224364258121)
+The figure stands in its display case with the game's title screen as a backdrop and the license in front. The name and date of birth on the license are covered in these photos.
+
+## How I made it
+
+### 1. Modeling
+
+My girlfriend plays R.E.P.O. with a customized character, so I used it as the reference and modeled it in Fusion 360: a round tomato head with a green stem, huge bulging eyes, pointed ears, glasses sliding down its face and a green hoodie with drawstrings.
+
+| Head and hoodie | Rendered in color |
+|---|---|
+| ![Model of the head and hoodie in Fusion 360](images/repo-cad.jpg) | ![Color render of the figure](images/repo-render.jpg) |
+
+### 2. Printing
+
+I printed the figure in separate parts. Some prints failed and some parts didn't fit together, so I went back to the model, fixed them and printed them again.
+
+<img src="images/repo-print.jpg" alt="The printed figure before painting" width="480">
+
+This is a test fit before painting. The glasses are bent from green wire.
+
+### 3. Painting
+
+After smoothing the surface, I painted the body red, masked it with tape and painted the hoodie green.
+
+| Red base coat | Finished paint |
+|---|---|
+| ![The figure with its red base coat](images/paint-red.jpg) | ![The painted figure](images/paint-done.jpg) |
+
+### 4. The moving mouth
+
+Inside the body there is a central post, a spring and the parts that move the head. When you press the figure, the top of the head tilts back and the mouth opens.
+
+<img src="images/repo-mechanism.jpg" alt="The post and spring inside the body" width="480">
+
+### 5. The R.E.P.O. license
+
+The figure felt a little plain on its own, so I made it an official-looking license. I generated the design with GPT and engraved it on an acrylic plate. It has a portrait, a level, an address in "R.E.P.O. City" and a city hall stamp.
+
+<img src="images/license.jpg" alt="The R.E.P.O. license engraved on an acrylic plate" width="560">
+
+### 6. Case and packing
+
+The display case is built from interlocking panels. I filled it with shredded paper to protect the figure as a gift.
+
+<img src="images/packing.jpg" alt="The figure packed in shredded paper inside its case" width="560">
+
+## More
+
+[Build post on my blog (Korean)](https://blog.naver.com/dhelwllcd/224364258121)
 
 ---
 
-개인이 만든 팬 작품이며, 원작 R.E.P.O.의 권리는 권리자에게 있습니다. 모델링 파일은 배포하지 않습니다.
+This is a personal fan-made work. All rights to R.E.P.O. belong to their respective owners. The model files are not distributed.
