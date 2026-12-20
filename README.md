@@ -3,11 +3,13 @@
 A hand-painted, 3D-printed figure of a character from the game R.E.P.O., made as a gift for my girlfriend.
 **Press it and its mouth opens.** It comes with a name stand, an engraved R.E.P.O. license and a display case.
 
+I made it in **June 2026**. I modeled, printed and painted the figure myself, **without using AI**.
+
 <img src="images/repo-mouth.gif" alt="The R.E.P.O. figure opening its mouth when pressed" width="600">
 
 | Made in | June 2026 |
 |---|---|
-| **Modeled in** | Fusion 360 |
+| **Modeled in** | Fusion 360, by hand (no AI-generated models) |
 | **Made with** | 3D printing, sanding, painting, engraving |
 | **The set** | Figure, name stand, R.E.P.O. license, display case |
 
@@ -51,7 +53,7 @@ Inside the body there is a central post, a spring and the parts that move the he
 
 ### 5. The R.E.P.O. license
 
-The figure felt a little plain on its own, so I made it an official-looking license. I generated the design with GPT and engraved it on an acrylic plate. It has a portrait, a level, an address in "R.E.P.O. City" and a city hall stamp.
+The figure felt a little plain on its own, so I made it an official-looking license. This is the only part where I used AI: I generated the card design with GPT, then engraved it on an acrylic plate. It has a portrait, a level, an address in "R.E.P.O. City" and a city hall stamp.
 
 <img src="images/license.jpg" alt="The R.E.P.O. license engraved on an acrylic plate" width="560">
 
